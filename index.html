@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Zero-Based Budget Starter Kit | The Savvy Saver</title>
+<meta name="description" content="Run a family budget on one income with a simple, NZ-tested system from The Savvy Saver. The starter kit with the workbook, spreadsheet, family fund setup, and debt-payoff plan.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Zero-Based Budget Starter Kit | The Savvy Saver">
+<meta property="og:description" content="A simple budgeting system for one-income NZ families. The workbook, spreadsheet, family fund setup, and debt-payoff plan from The Savvy Saver.">
+<meta property="og:url" content="https://andrei170.github.io/the-savvy-saver-landing/">
+<meta property="og:image" content="https://andrei170.github.io/the-savvy-saver-hub/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Zero-Based Budget Starter Kit | The Savvy Saver">
+<meta name="twitter:description" content="A simple budgeting system for one-income NZ families. From The Savvy Saver.">
+<meta name="twitter:image" content="https://andrei170.github.io/the-savvy-saver-hub/og-image.png">
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;🌿&lt;/text&gt;&lt;/svg&gt;">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#2c2520;
+    --cream:#fbf6ef;
+    --cream-2:#f3ebde;
+    --blush:#f4d8d2;
+    --rose:#c97a76;
+    --rose-dark:#a85b56;
+    --sage:#8a9b86;
+    --gold:#b88f3c;
+    --muted:#6e6256;
+    --line:#ebe1ce;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.72;font-size:17px;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.18;color:var(--ink);letter-spacing:-0.005em;}
+  h1{font-size:3rem;}
+  h2{font-size:2.1rem;}
+  h3{font-size:1.25rem;}
+  p{margin-bottom:1rem;}
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px;}
+  section{padding:78px 0;}
+
+  .btn{display:inline-block;background:var(--rose);color:#fff;font-weight:600;font-size:1.04rem;padding:16px 36px;border-radius:50px;border:none;cursor:pointer;letter-spacing:.01em;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;box-shadow:0 8px 22px rgba(201,122,118,.3);}
+  .btn:hover{background:var(--rose-dark);transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,122,118,.42);}
+  .btn-sm{padding:11px 22px;font-size:.93rem;}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(251,246,239,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .wordmark{font-family:'Fraunces',serif;font-weight:600;font-size:1.25rem;color:var(--ink);font-style:italic;}
+  .wordmark .leaf{color:var(--sage);font-style:normal;margin-right:4px;}
+
+  .hero{background:linear-gradient(180deg,var(--blush) 0%, var(--cream) 80%);padding:96px 0 88px;text-align:center;border-bottom:1px solid var(--line);}
+  .hero .kicker{font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;font-weight:700;color:var(--rose-dark);margin-bottom:22px;}
+  .hero h1{max-width:20ch;margin:0 auto;font-size:3.2rem;}
+  .hero h1 .it{font-style:italic;color:var(--rose-dark);}
+  .hero-rule{width:60px;height:3px;background:var(--sage);margin:24px auto 22px;}
+  .hero-sub{font-size:1.2rem;color:var(--muted);max-width:54ch;margin:6px auto 30px;}
+  .trust-line{margin-top:24px;font-size:.95rem;color:var(--ink);font-weight:600;}
+
+  .cred{background:var(--ink);color:#ece5d6;padding:26px 0;}
+  .cred-label{text-align:center;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:#c9bda7;margin-bottom:14px;font-weight:700;}
+  .cred-grid{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;align-items:center;}
+  .cred-grid span{font-family:'Fraunces',serif;font-style:italic;font-size:1.05rem;color:#ece5d6;}
+  .cred-grid .dot{color:var(--gold);font-style:normal;}
+
+  .lead{font-size:1.18rem;color:var(--muted);max-width:60ch;}
+  .pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px;}
+  .pain{background:#fff;border:1px solid var(--line);border-left:4px solid var(--rose);padding:20px 22px;border-radius:6px;font-weight:600;color:var(--ink);}
+
+  .alt{background:var(--cream-2);}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:42px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px 26px;transition:transform .2s ease, box-shadow .2s ease;}
+  .card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(44,37,32,.1);}
+  .pill-num{font-family:'Fraunces',serif;width:52px;height:52px;border-radius:50%;background:var(--sage);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.3rem;margin-bottom:18px;}
+
+  .vsl-box{max-width:820px;margin:36px auto 0;aspect-ratio:16/9;border-radius:12px;background:linear-gradient(135deg,var(--ink),#3d342c);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#e8ddc7;border:1px solid rgba(0,0,0,.06);cursor:pointer;transition:transform .2s ease;}
+  .vsl-box:hover{transform:scale(1.01);}
+  .play{width:78px;height:78px;border-radius:50%;background:var(--rose);display:flex;align-items:center;justify-content:center;margin-bottom:18px;box-shadow:0 8px 24px rgba(201,122,118,.45);}
+  .play::after{content:"";border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px;}
+  .vsl-label{font-weight:500;font-size:1.05rem;font-family:'Fraunces',serif;font-style:italic;}
+
+  .stack{max-width:740px;margin:38px auto 0;}
+  .stack-item{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin-bottom:14px;}
+  .check{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--sage);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;margin-top:2px;}
+  .stack-item h3{font-size:1.08rem;margin-bottom:4px;}
+  .stack-item p{margin:0;color:var(--muted);font-size:.97rem;}
+
+  .price-box{max-width:520px;margin:40px auto 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:42px 32px;text-align:center;box-shadow:0 20px 50px rgba(201,122,118,.14);}
+  .price-box .tag{display:inline-block;background:var(--ink);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:30px;margin-bottom:18px;}
+  .price-headline{font-family:'Fraunces',serif;font-size:2.1rem;color:var(--ink);line-height:1.1;margin-bottom:4px;}
+  .price-alt{color:var(--muted);font-size:.98rem;margin:8px 0 22px;}
+  .price-box .btn{width:100%;}
+  .guarantee{font-size:.88rem;color:var(--muted);margin-top:16px;}
+
+  .story{background:var(--ink);color:#ece5d6;}
+  .story h2{color:#fff;}
+  .story .eyebrow{color:var(--gold);}
+  .story p{color:#cfc8b9;font-size:1.1rem;}
+  .story-grid{display:grid;grid-template-columns:1fr;gap:18px;max-width:760px;margin:0 auto;text-align:center;}
+
+  .final{text-align:center;background:var(--cream-2);}
+  .final h2{max-width:22ch;margin:0 auto 16px;}
+
+  .faq{max-width:780px;margin:34px auto 0;}
+  .q{border:1px solid var(--line);border-radius:10px;margin-bottom:12px;background:#fff;overflow:hidden;}
+  .q-head{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:20px 24px;font-weight:600;font-size:1.05rem;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:'Fraunces',serif;}
+  .q-icon{flex-shrink:0;font-size:1.4rem;color:var(--rose);transition:transform .25s ease;font-weight:700;}
+  .q.open .q-icon{transform:rotate(45deg);}
+  .q-body{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);}
+  .q-body p{padding:0 24px 20px;margin:0;}
+
+  .disclaimer{background:var(--cream-2);padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .disclaimer p{margin:0 auto;max-width:760px;font-size:.86rem;color:var(--muted);text-align:center;font-style:italic;}
+
+  footer{background:var(--ink);color:#b9b09f;padding:40px 0;}
+  .foot-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;}
+  .foot-nav{display:flex;gap:24px;flex-wrap:wrap;}
+  .foot-nav a{color:#b9b09f;font-size:.92rem;transition:color .2s ease;}
+  .foot-nav a:hover{color:#fff;}
+  .copy{font-size:.85rem;color:#8a8273;margin-top:8px;width:100%;}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.show{opacity:1;transform:none;}
+  .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-weight:700;font-size:.8rem;color:var(--rose-dark);margin-bottom:12px;}
+  .center{text-align:center;}
+
+  @media(max-width:860px){
+    h1{font-size:2.1rem;}.hero h1{font-size:2.2rem;}h2{font-size:1.6rem;}
+    .pillars{grid-template-columns:1fr;}
+    .pain-grid{grid-template-columns:1fr;}
+    section{padding:56px 0;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="wrap nav-inner">
+    <div class="wordmark"><span class="leaf">🌿</span>The Savvy Saver</div>
+    <a href="#kit" class="btn btn-sm">Get the Kit</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker reveal">For one-income NZ families</p>
+    <h1 class="reveal">Run your family budget <span class="it">without running out of money.</span></h1>
+    <div class="hero-rule reveal"></div>
+    <p class="hero-sub reveal">The Zero-Based Budget Starter Kit: the workbook, the spreadsheet, the family fund setup, and the debt-payoff plan I used to take control of our household on one income.</p>
+    <a href="#kit" class="btn reveal">Get the Kit</a>
+    <p class="trust-line reveal">From Rachel Leutele, The Savvy Saver. Featured on RNZ, Whai Rawa, and rova "Making Cents."</p>
+  </div>
+</header>
+
+<!-- CREDIBILITY BAR -->
+<div class="cred">
+  <div class="wrap">
+    <div class="cred-label">As featured in</div>
+    <div class="cred-grid">
+      <span>RNZ</span><span class="dot">&bull;</span>
+      <span>Whai Rawa / Sorted Money Month</span><span class="dot">&bull;</span>
+      <span>rova "Making Cents" with Frances Cook</span><span class="dot">&bull;</span>
+      <span>Māori Millionaire Podcast</span>
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow reveal">Real talk</p>
+    <h2 class="reveal">It's not the budgeting. It's that there's no plan.</h2>
+    <p class="lead reveal">You're doing the shopping, the meal-planning, the pickups, the fortnightly juggle. By Wednesday the money's already nervous, and "be better with money" is not a plan, it's a feeling. Sound familiar?</p>
+    <div class="pain-grid">
+      <div class="pain reveal">The money runs out before payday, and you can't quite tell where it went.</div>
+      <div class="pain reveal">Groceries keep going up, but the income doesn't, and meal-planning feels like another job.</div>
+      <div class="pain reveal">There's a bit of debt sitting there that just won't budge.</div>
+      <div class="pain reveal">Most "money" content online is for single high-earners, not a family on one income.</div>
+      <div class="pain reveal">You feel a quiet shame about not having it figured out, and no one talks honestly about it.</div>
+      <div class="pain reveal">You want a system, not another goal. A plan that actually fits a family week.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow reveal center">The method</p>
+    <h2 class="reveal center">The Savvy Saver Method</h2>
+    <p class="lead reveal center" style="margin:14px auto 0;">Three steps. Built for one-income families, not finance influencers.</p>
+    <div class="pillars">
+      <div class="card reveal">
+        <div class="pill-num">1</div>
+        <h3>Allocate Every Dollar</h3>
+        <p>Every dollar gets a job before the week starts, so the week stops deciding for you. Zero-based budgeting, plain and gentle.</p>
+      </div>
+      <div class="card reveal">
+        <div class="pill-num">2</div>
+        <h3>Build the Family Fund</h3>
+        <p>The separate-accounts setup that takes the willpower out of saving and turns the family fund into something automatic.</p>
+      </div>
+      <div class="card reveal">
+        <div class="pill-num">3</div>
+        <h3>Pay Off What's Weighing You Down</h3>
+        <p>The order, the rhythm, and the practical steps that turn small fortnightly payments into real debt going down.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VSL -->
+<section>
+  <div class="wrap">
+    <h2 class="reveal center">Watch this first</h2>
+    <div class="vsl-box reveal">
+      <div class="play"></div>
+      <div class="vsl-label">Your walkthrough video goes here.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow reveal center">What's inside</p>
+    <h2 class="reveal center">A starter kit, not a course</h2>
+    <p class="lead reveal center" style="margin:14px auto 0;">Set it up in one afternoon. Use it forever.</p>
+    <div class="stack">
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The Zero-Based Budget workbook</h3><p>Printable PDF. Sit down with a cuppa and fill it in. No spreadsheet anxiety required.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The fill-in-the-blanks spreadsheet</h3><p>Google Sheets and Excel versions, with the same categories already set up. You just type your numbers.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The Family Fund setup guide</h3><p>How to split the household money across accounts so saving stops needing willpower.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The debt-payoff plan worksheet</h3><p>The order and the rhythm that worked for our family, on one income. No magic, no settle-with-creditors stuff.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The walkthrough video</h3><p>A short video where I'm in your ear while you set the whole thing up. Like having a mate over the table.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>Quick grocery and household wins</h3><p>A short checklist of the NZ-retailer hacks that find money in a normal week (Warehouse, Kmart, Pak'nSave).</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="kit">
+  <div class="wrap">
+    <h2 class="reveal center">Get the Kit</h2>
+    <div class="price-box reveal">
+      <span class="tag">The Zero-Based Budget Starter Kit</span>
+      <div class="price-headline">Less than a takeaway dinner.</div>
+      <div class="price-alt">Instant download. Lifetime access. Set up in one afternoon.</div>
+      <a href="https://thesavvysaver.myflodesk.com/freetemplate" class="btn" target="_blank" rel="noopener">Get the Kit</a>
+      <div class="guarantee">Built for one-income NZ families. Not regulated financial advice.</div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story">
+  <div class="wrap story-grid">
+    <p class="eyebrow reveal">Why I built this</p>
+    <h2 class="reveal">A lawyer, then a mum, then a budget that finally worked.</h2>
+    <p class="reveal">I'm Rachel, a Napier-based mum of two. I trained as a lawyer, then left during my first pregnancy because hyperemesis is no joke, and we suddenly had to run a family on one income.</p>
+    <p class="reveal">Over three years, on that one income, we paid off about twenty thousand dollars of debt. Not by working magic or finding more money. By giving every dollar a job, building a small family fund, and chipping away at the debt in the right order.</p>
+    <p class="reveal">RNZ wrote about it. Whai Rawa featured the family fund I helped coordinate for fifteen of us to get to Sāmoa. I built this kit because the method is too simple to keep to myself.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow reveal center">Good questions</p>
+    <h2 class="reveal center">Before you grab it</h2>
+    <div class="faq">
+      <div class="q"><button class="q-head">I've tried budgeting before and it didn't stick.<span class="q-icon">+</span></button><div class="q-body"><p>Same. The reason most budgets fail is they're a goal, not a system. The kit gives you the system: the categories, the accounts, the order. You just put your numbers in.</p></div></div>
+      <div class="q"><button class="q-head">Is this just for one-income families?<span class="q-icon">+</span></button><div class="q-body"><p>It's built for one-income NZ families because that's our life and that's whose questions I get most. But the same zero-based method works for two-income households too. The maths is the same.</p></div></div>
+      <div class="q"><button class="q-head">I'm bad with spreadsheets.<span class="q-icon">+</span></button><div class="q-body"><p>You don't need to be. The kit comes with a printable workbook (pen and paper), a fill-in-the-blanks spreadsheet, and a short video where I walk you through the whole thing.</p></div></div>
+      <div class="q"><button class="q-head">Is this financial advice?<span class="q-icon">+</span></button><div class="q-body"><p>No, and it's important to be clear about that. This is general information about household budgeting and self-directed debt payoff, for educational purposes only. It's not regulated financial advice and it doesn't recommend any specific investment, KiwiSaver fund, mortgage, or insurance. For that, speak to a licensed financial adviser.</p></div></div>
+      <div class="q"><button class="q-head">Will I really be debt-free?<span class="q-icon">+</span></button><div class="q-body"><p>That depends on your numbers and your life. I'm sharing the method that worked for our family, and a lot of others'. Individual results vary, and the kit is a tool, not a promise.</p></div></div>
+      <div class="q"><button class="q-head">What if it's not for me?<span class="q-icon">+</span></button><div class="q-body"><p>It's a small one-time spend designed to be useful in your first afternoon. If you grab it, set it up, and decide it's not for you, message me and we'll sort it.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="reveal">Stop wondering where the money went. Give every dollar a job.</h2>
+    <p class="lead reveal center" style="margin:0 auto 28px;">Get the kit, set it up this week, and run the next fortnight on a real plan.</p>
+    <a href="#kit" class="btn reveal">Get the Kit</a>
+  </div>
+</section>
+
+<!-- DISCLAIMER -->
+<div class="disclaimer">
+  <div class="wrap">
+    <p>General information for educational purposes only. Not regulated financial advice. This kit is a self-directed budgeting tool and does not provide personalised financial product, KiwiSaver, mortgage, or insurance recommendations. Individual results vary.</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-inner">
+    <div class="wordmark" style="color:#fff;"><span style="color:var(--sage);">🌿</span> The Savvy Saver</div>
+    <div class="foot-nav">
+      <a href="#kit">Get the Kit</a>
+      <a href="#">Free Budget Template</a>
+      <a href="#">As Seen In</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="copy">&copy; 2026 The Savvy Saver / Rachel Leutele. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  document.querySelectorAll('.q-head').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var q = btn.parentElement;
+      var body = q.querySelector('.q-body');
+      var isOpen = q.classList.contains('open');
+      document.querySelectorAll('.q').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.q-body').style.maxHeight = null;
+      });
+      if(!isOpen){ q.classList.add('open'); body.style.maxHeight = body.scrollHeight + 'px'; }
+    });
+  });
+</script>
+<script>(function(){function fix(im){if(im.complete&&im.naturalWidth===0){im.style.display='none';}im.addEventListener('error',function(){this.style.display='none';});}document.querySelectorAll('img').forEach(fix);})();</script>
+</body>
+</html>
